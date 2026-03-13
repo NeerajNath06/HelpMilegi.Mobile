@@ -1,0 +1,25 @@
+export type RootStackParamList = {
+  Splash: undefined;
+  OtpLogin: undefined;
+  OtpVerification: undefined;
+  CustomerTabs: undefined;
+  ProviderTabs: undefined;
+  SearchServices: undefined;
+  CategoryListing: undefined;
+  ProviderList: undefined;
+  ProviderProfile: undefined;
+  Chat: undefined;
+  VideoCall: undefined;
+  Booking: undefined;
+  BookingHistory: undefined;
+  Payment: undefined;
+  Review: undefined;
+  Dispute: undefined;
+  Profile: undefined;
+  IncomingJobRequests: undefined;
+  JobDecision: undefined;
+  LiveLocation: undefined;
+  Wallet: undefined;
+  SubscriptionPlans: undefined;
+  JobHistory: undefined;
+};
